@@ -1,0 +1,43 @@
+body {
+    background-color: #f4f4f4;
+    color: #000000;
+    background-image: url(../Atividade/img/images.jpg);
+    background-size: cover;
+    height: 100%;
+    margin: 0;
+ 
+}
+nav a{
+    color: #f4f4f4;
+    padding: 10px 20px;
+    font-size: 25px;
+    display: flex;
+    
+}
+
+header {
+    background-color: #93d6f2;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+main {
+    padding: 20px;
+    text-align: justify;
+    background-color: #93d6f2;
+    margin: 50px auto;
+    width: 50%;
+    border-radius: 20px;
+
+}
+p{
+    font-size: 20px;
+}
+
+footer {
+    background-color: #93d6f2;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 65vh
+}

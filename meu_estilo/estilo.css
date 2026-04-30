@@ -1,0 +1,33 @@
+  h1{
+            font-family: "cursive";
+            color: blueviolet;
+            background-color: #f8eb97;
+            text-align: center;
+        }
+        p{
+          font-family: Arial, Helvetica, sans-serif;
+          font-size: 1.2em;
+          text-indent: 2em;
+        }
+        .par{
+          background-color: #b3ecff;
+          color: #000000;        
+        }
+        #primeiro{
+          border: 2px dotted #000000;
+        }
+        .especial{
+          font-size: 2em;
+        }
+        header{
+          display: flex;
+          gap: 10px;
+          justify-content: center;
+          align-items: center;
+        }
+        main{
+          width: 80%;
+          margin: 0 auto;
+          background-image: url("../imagens/images.jpg");
+          background-size: contain;
+        }

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário de Pré-Matrícula</title>
+    <link rel="stylesheet" href="../Formulário/estilosf.css">
+</head>
+<body>
+
+<main class="container">
+    <header>
+    <h1>Escola Virtual</h1>
+    <h2>Formulário de Pré-Matrícula</h2>
+    </header>
+
+    <form>
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+
+            <label>Nome do Aluno:</label>
+            <input type="text" name="nome" required><br>
+
+            <label>Data de Nascimento:</label>
+            <input type="date" name="nascimento" required><br>
+
+            <label>Nome da Mãe:</label>
+            <input type="text" name="mae"><br>
+
+            <label>Nome do Pai:</label>
+            <input type="text" name="pai"><br>
+
+            <label>Telefone:</label> 
+            DDD
+            (<input type="text" name="ddd" size="2" maxlength="2">)
+            tel:
+            <input type="tel" name="telefone">
+            Ramal:
+            <input type="text" name="ramal" size="4"><br>
+
+            <label>E-mail:</label>
+            <input type="email" name="email"><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Informações de Matrícula</legend>
+            
+            <label>Série:</label>
+            <select name="serie">
+                <option value="pre">Pré-escolar</option>
+                <option value="fund1">Fundamental I</option>
+                <option value="fund2">Fundamental II</option>
+                <option value="medio">Ensino Médio</option>
+            </select><br>
+
+            <label>Turno:</label>
+            <div class="inline">
+                <input type="radio" name="turno" value="manha"> Manhã
+            </div>
+            <div class="inline">
+                <input type="radio" name="turno" value="tarde"> Tarde
+            </div><br><br>
+       
+
+            <label>Atividades:</label><br>
+            <input type="checkbox" name="atividades" value="informatica"> Informática<br>
+            <input type="checkbox" name="atividades" value="musica"> Música<br>
+            <input type="checkbox" name="atividades" value="balet"> Balet<br>
+            <input type="checkbox" name="atividades" value="pintura"> Pintura<br>
+            <input type="checkbox" name="atividades" value="judo"> Judô<br>
+            <input type="checkbox" name="atividades" value="futebol"> Futebol<br>
+        </fieldset>
+
+        <div class="buttons">
+            <input type="submit" value="Enviar Formulário">
+            <input type="reset" value="Limpar Campos">
+            <button type="button" onclick="window.location.href='../Atividade/index.html'">Voltar á Página Inicial</button>
+        </div>
+
+    </form>
+</main>
+
+</body>
+</html>
